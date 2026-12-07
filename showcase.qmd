@@ -71,3 +71,16 @@ build_showcase(df)
 ```
 
 :::
+
+# Fall 2026
+
+::: {.grid}
+
+```{r}
+#| results: asis
+
+df <- get_showcase_df('2026-Fall')
+build_showcase(df)
+```
+
+:::
